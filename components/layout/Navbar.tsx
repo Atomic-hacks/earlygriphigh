@@ -32,7 +32,7 @@ export default function Navbar() {
   const menuItems = [
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
-    { name: "Facilities", href: "/facilities" },
+    { name: "Services", href: "/services" },
     { name: "Gallery", href: "/gallery" },
     { name: "Contact", href: "/contact" },
     { name: "LogIn", href: "/login" },
@@ -64,15 +64,15 @@ export default function Navbar() {
                       isScrolled ? "text-blue-400" : "text-white"
                     }`}
                   >
-                    EarlyGripHigh
+                    Push to Profit
                   </span>
-                  <span
+                  {/* <span
                     className={`text-lg font-light tracking-wider transition-colors duration-500 ${
                       isScrolled ? "text-blue-400" : "text-white/80"
                     }`}
                   >
                     School
-                  </span>
+                  </span> */}
                 </div>
               </a>
             </div>
