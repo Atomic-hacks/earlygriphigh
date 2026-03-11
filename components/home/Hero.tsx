@@ -212,9 +212,9 @@ export default function Hero() {
                   letterSpacing: "-0.06em",
                 }}
               >
-                <span className="block">EARLYGRIPHIGH</span>
+                <span className="block">Push to</span>
                 <span className="block text-white/95 -mt-2">
-                  secondary School
+                  Profit
                 </span>
               </h1>
             </div>
@@ -323,8 +323,8 @@ export default function Hero() {
                 letterSpacing: "-0.08em",
               }}
             >
-              <span className="block">EARLYGRIPHIGH</span>
-              <span className="block text-white/95">Secondary School</span>
+              <span className="block">Push to Profit</span>
+              <span className="block text-white/95"></span>
             </h1>
           </div>
 
@@ -351,7 +351,7 @@ export default function Hero() {
                   letterSpacing: "0.02em",
                 }}
               >
-                Shaping Tomorrow&apos;s Leaders Today!
+                Shaping Tomorrow&apos;s Leaders in business Today!
                 <span className="block mt-1 text-white/80">Great Value</span>
               </h2>
             </div>

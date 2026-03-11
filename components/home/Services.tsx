@@ -169,7 +169,7 @@ const FacilityCard = ({ facility, index }: FacilityCardProps) => {
           className={`flex items-center text-${facility.accentColor} text-sm font-medium mt-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
           whileHover={{ x: 2 }}
         >
-          <Link href="/facilities">Explore facility</Link>
+          <Link href="/services">Explore services</Link>
         </motion.div>
       </div>
     </motion.div>
@@ -198,7 +198,7 @@ export default function MinimalFacilities() {
                 transition={{ duration: 0.8, delay: 0.2 }}
               />
               <span className="text-sm font-medium text-slate-800 tracking-wider uppercase">
-                World-Class Infrastructure
+                World-Class Business Programs
               </span>
               <motion.div
                 className="w-12 h-px bg-gradient-to-r from-emerald-800 to-blue-800"
@@ -212,7 +212,7 @@ export default function MinimalFacilities() {
               <h2 className="text-4xl lg:text-5xl font-light text-slate-900">
                 Our{" "}
                 <span className="bg-gradient-to-r from-blue-800 to-emerald-800 bg-clip-text text-transparent font-medium">
-                  Facilities
+                  Services
                 </span>
               </h2>
 
