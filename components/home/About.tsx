@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { motion, useInView, Variants } from "framer-motion";
+import Link from "next/link";
 
 export default function About() {
   const videoRef = useRef(null);
@@ -227,7 +228,7 @@ export default function About() {
                     transition={{ duration: 2, delay: 0.3 }}
                     style={{ backgroundSize: "200% 200%" }}
                   >
-                    Welcome to
+                    Meet the
                   </motion.span>
                   <br />
                   <motion.span
@@ -240,7 +241,7 @@ export default function About() {
                     }
                     transition={{ duration: 0.8, delay: 0.8 }}
                   >
-                    Earlygrip High School
+                    Convener
                   </motion.span>
                 </motion.h1>
 
@@ -251,26 +252,28 @@ export default function About() {
                   transition={{ duration: 1, delay: 1 }}
                 />
 
-                <motion.h2
+                {/* <motion.h2
                   className="text-2xl md:text-3xl font-light text-gray-800 leading-relaxed"
                   variants={fadeInUp}
                 >
                   Scientia Pro Excellentiae et Ministerio
-                </motion.h2>
+                </motion.h2> */}
 
                 <motion.p
                   className="text-sm text-gray-500 font-medium"
                   variants={fadeInUp}
                 >
-                  &quot;Knowledge for Excellence and Service&quot;
+                  Lead Consultant, Janelheight Consult Ltd Business & Personal
+                  Development Consultant | Serial Entrepreneur | Sales
+                  Strategist | Team Builder | Public & Motivational Speaker
                 </motion.p>
               </motion.div>
 
               <motion.div className="space-y-6" variants={staggerContainer}>
                 {[
-                  "We are proud to welcome you to Early Grip High School. We are a fully boarding, non-denominational, mixed school for boys and girls located in Port Harcourt, Rivers State, in a quiet environment that promotes learning.",
-                  "EGHS opened its welcoming doors in September 2017 to its first set of students. We aim to produce world-class education, future leaders, and solution providers under the instruction of well-grounded educators.",
-                  "We use 21st Century learning approaches to ensure we deliver excellent and international standard education while maintaining cost-effective, quality education.",
+                  "Jane Maxwell is a seasoned business and personal development consultant with over nine years of professional experience spanning indigenous and international health and wellness organizations. She has built a strong reputation for helping individuals and organizations develop strategic clarity, leadership capacity, and sustainable profitability.",
+                  "She is the Founder of the Push to Profit Business Community, a platform committed to helping small and medium-sized business owners become better versions of themselves through structured group and personalized mentorship sessions. Through this community, she equips entrepreneurs with practical business knowledge, personal development tools, and profit driven strategies.",
+                  "Jane is also the Convener of the Push to Profit Business Conference, an annual first-quarter event designed to help business owners gain clarity, position strategically, think intelligently, and increase profitability. The conference has become a transformational platform for emerging and growing entrepreneurs.",
                 ].map((text, index) => (
                   <motion.p
                     key={index}
@@ -294,7 +297,7 @@ export default function About() {
                   whileTap={{ scale: 0.95 }}
                 >
                   <span className="flex items-center space-x-2">
-                    <span>Learn More About EGHS</span>
+                  <Link href="/about">Read More</Link>
                     <motion.span
                       className="transform transition-transform"
                       whileHover={{ x: 5 }}
@@ -316,7 +319,7 @@ export default function About() {
               >
                 <div className="relative overflow-hidden shadow-2xl">
                   <motion.img
-                    src="/29.jpghttps://res.cloudinary.com/dl0krsagd/image/upload/v1762898386/29_d1mb7v.jpg"
+                    src="/ceopushtoprofit.png"
                     alt="Earlygrip High School Campus"
                     className="w-full h-auto"
                     style={{
@@ -391,8 +394,8 @@ export default function About() {
       {/* School Statistics Section */}
       <motion.section
         ref={statsRef}
-        className="relative py-20 bg-gradient-to-r from-blue-900 to-gray-800"
-        initial={{ opacity: 0, y: 100 }}
+        className="relative py-20 bg-gradient-to-r "
+        initial={{ opacity: 0, y: 100, backgroundColor: "#ADFF2F" }}
         animate={isStatsInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 100 }}
         transition={{ duration: 1, ease: "easeOut" }}
       >
@@ -407,7 +410,7 @@ export default function About() {
               className="text-3xl md:text-4xl font-light text-white mb-4"
               variants={fadeInUp}
             >
-              Our Journey Since 2017
+              Our Journey Since 2023
             </motion.h2>
             <motion.div
               className="w-24 h-0.5 bg-white mx-auto"
@@ -424,9 +427,9 @@ export default function About() {
             animate={isStatsInView ? "visible" : "hidden"}
           >
             {[
-              { number: "2017", label: "Year Established" },
-              { number: "100%", label: "Boarding School" },
-              { number: "21st", label: "Century Learning" },
+              { number: "1000+", label: "Participants" },
+              { number: "100+", label: "Speakers" },
+              { number: "200+", label: "Businesses" },
             ].map((stat, index) => (
               <motion.div
                 key={index}
