@@ -136,16 +136,16 @@ export default function Footer() {
               <div className="flex items-center space-x-4 mb-6">
                 <img
                   src="/logo.png"
-                  alt="EarlyGripHigh School"
+                  alt="Push to Profit"
                   className="w-12 h-12 rounded-lg"
                 />
                 <div className="flex flex-col">
                   <h3 className="text-xl font-light text-white">
-                    EarlyGripHigh
+                    Push to Profit
                   </h3>
-                  <span className="text-lg font-light text-white/80">
+                  {/* <span className="text-lg font-light text-white/80">
                     School
-                  </span>
+                  </span> */}
                 </div>
               </div>
 
@@ -166,7 +166,7 @@ export default function Footer() {
                 {
                   icon: Instagram,
                   name: "Instagram",
-                  link: "https://www.instagram.com/earlygriphighschool",
+                  link: "https://www.instagram.com/p/DU_f4hrDf47/",
                 },
               ].map((social) => (
                 <a
@@ -260,7 +260,7 @@ export default function Footer() {
               {[
                 { name: "Home", href: "/" },
                 { name: "About", href: "/about" },
-                { name: "Facilities", href: "/facilities" },
+                { name: "Services", href: "/services" },
                 { name: "Gallery", href: "/gallery" },
                 { name: "Contact", href: "/contact" },
                 { name: "Login", href: "/login" },
@@ -372,7 +372,7 @@ export default function Footer() {
 
             <div className="text-center">
               <p className="text-sm text-white/50 font-light">
-                Copyright © 2025 EarlyGripHigh School. All rights reserved.
+                Copyright © 2025 Push to Profit. All rights reserved.
               </p>
             </div>
 
